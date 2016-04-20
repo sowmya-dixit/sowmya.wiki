@@ -16,42 +16,44 @@ Output is the aggregate record for the content summary in a given time period. H
 
 ```javascript
 // Schema for the Content Summary
-{ 
+{
 
-    "eid" : ME_CONTENT_SUMMARY, 
-    "ets" : 1461063281441, 
-    "syncts" : 1459926017872, 
-    "ver" : 1.0, 
-    "mid" : 7B29B095027BE507FD84F0D5747F9628, 
-    "context" : -{ 
-        "pdata" : -{ 
-            "id" : AnalyticsDataPipeline, 
-            "model" : ContentSummary, 
-            "ver" : 1.0 
-        }, 
-        "granularity" : DAY, 
-        "date_range" : -{ 
-            "from" : 1451883918160, 
-            "to" : 1459926017872 
-        } 
-    }, 
-    "dimensions" : -{ 
-        "gdata" : -{ 
-            "id" : org.ekstep.lit.moon_cap.story, 
-            "ver" : 1.0.42 
-        } 
-    }, 
-    "edata" : -{ 
-        "eks" : -{ 
-            "averageInteractionsPerMin" : 22.86, 
-            "averageTimeSpent" : 216.72, 
-            "timeSpent" : 121365.09999999998, 
-            "totalInteractionEvents" : 46240, 
-            "tsPerWeek" : 8668.935714285713, 
-            "totalSessions" : 560, 
-            "sessionsPerWeek" : 40 
-        } 
-    } 
+    "eid" : ME_CONTENT_SUMMARY,
+    "ets" : 1461148037364,
+    "syncts" : 1460453154012,
+    "ver" : 1.0,
+    "mid" : B42674904184D60BB31D3A707B84D035,
+    "context" : -{
+        "pdata" : -{
+            "id" : AnalyticsDataPipeline,
+            "model" : ContentSummary,
+            "ver" : 1.0
+        },
+        "granularity" : DAY,
+        "date_range" : -{
+            "from" : 1451883918030,
+            "to" : 1460453154012
+        }
+    },
+    "dimensions" : -{
+        "gdata" : -{
+            "id" : org.ekstep.story.en.elephant,
+            "ver" : 1.0.42
+        }
+    },
+    "edata" : -{
+        "eks" : -{
+            "averageInteractionsPerMin" : 15.87,
+            "averageTimeSpent" : 91.89,
+            "timeSpent" : 16908.36,
+            "mimeType" : application/vnd.ekstep.ecml-archive,
+            "contentType" : Story,
+            "totalInteractionEvents" : 4471,
+            "tsPerWeek" : 1127.224,
+            "totalSessions" : 184,
+            "sessionsPerWeek" : 12
+        }
+    }
 
 }
 ```
