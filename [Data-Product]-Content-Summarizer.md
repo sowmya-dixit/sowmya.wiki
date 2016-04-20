@@ -65,17 +65,19 @@ CREATE KEYSPACE content_db WITH replication = {
   'replication_factor': '1' 
 }; 
 
-CREATE TABLE contentsummary ( 
+CREATE TABLE contentsummary (
 	content_id text, 
-	start_date bigint, 
-	total_ts double, 
+	start_date timestamp, 
+	total_ts double,
 	total_num_sessions bigint, 
 	average_ts_session double, 
-	interactions_min_session list<double>, 
-	average_interactions_min double, 
-	num_sessions_week bigint, 
-	ts_week double, 
-	PRIMARY KEY (content_id) 
+	total_interactions bigint,
+	average_interactions_min double,
+	num_sessions_week double,
+	ts_week double,
+	content_type text,
+	mime_type text,
+	PRIMARY KEY (content_id)
 );
 ```
 
