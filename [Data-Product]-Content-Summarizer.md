@@ -23,8 +23,8 @@ Output is the aggregate record for the content summary in a given time period. H
     "syncts" : 1460453154012,
     "ver" : 1.0,
     "mid" : B42674904184D60BB31D3A707B84D035,
-    "context" : -{
-        "pdata" : -{
+    "context" : {
+        "pdata" : {
             "id" : AnalyticsDataPipeline,
             "model" : ContentSummary,
             "ver" : 1.0
@@ -35,14 +35,14 @@ Output is the aggregate record for the content summary in a given time period. H
             "to" : 1460453154012
         }
     },
-    "dimensions" : -{
-        "gdata" : -{
+    "dimensions" : {
+        "gdata" : {
             "id" : org.ekstep.story.en.elephant,
-            "ver" : 1.0.42
+            "ver" : 1.0
         }
     },
-    "edata" : -{
-        "eks" : -{
+    "edata" : {
+        "eks" : {
             "averageInteractionsPerMin" : 15.87,
             "averageTimeSpent" : 91.89,
             "timeSpent" : 16908.36,
