@@ -12,7 +12,7 @@
 Output is the aggregate record for the content summary in a given time period. Here output will be dispatched to two sources
 
 1. Measured Event of Content Summary, pushed to kafka 
-2. Update contentsummarizer database 
+2. Update contentsummary database 
 
 ```javascript
 // Schema for the Content Summary
