@@ -7,14 +7,15 @@
 ```javascript
 
 {
-	"eid": String,
-	"ets": Long,
-	"did": String,
-	"userId": String,
-	"userType": String, // STUDENT/TEACHER/PARENT
-	"stallId": String, //Stall name - CLASSROOM, STAFFROOM, HOME
-	"classroomId": String, // Present only if stallId=CLASSROOM
-	"edata": EDATA
+    "eid": String,
+    "ets": Long,
+    "did": String,
+    "userId": String,
+    "userType": String, // STUDENT/TEACHER/PARENT
+    "stallId": String, //Stall name - CLASSROOM, STAFFROOM, HOME
+    "classroomId": String, // Present only if stallId=CLASSROOM
+    "objectId": String, // Content Id
+    "edata": EDATA
 }
 ```
 
@@ -30,17 +31,18 @@
 Sample:
 ```javascript
 {
-  "eid": "START",
-  "ets": 1547613077259,
-  "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-  "userId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
-  "userType": "STUDENT",
-  "stallId": "CLASSROOM",
-  "classroomId": "grade1",
-  "edata": {
-    "type": "classroom",
-    "mode": "play"
-  }
+    "eid": "START",
+    "ets": 1547613077259,
+    "did": "8ceeb01fd99a6c2723d67aaa649190ba",
+    "userId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
+    "userType": "STUDENT",
+    "stallId": "CLASSROOM",
+    "classroomId": "grade1",
+    "objectId": "do_53487589875983478",
+    "edata": {
+        "type": "classroom",
+        "mode": "play"
+    }
 }
 ```
 
@@ -54,24 +56,24 @@ Sample:
 Sample:
 ```javascript
 {
-  "eid": "END",
-  "ets": 1547613077259,
-  "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-  "userId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
-  "userType": "STUDENT",
-  "stallId": "CLASSROOM",
-  "classroomId": "grade1",
-  "edata": {
-    "progress": 100,
-    "duration": 1354
-  }
+    "eid": "END",
+    "ets": 1547613077259,
+    "did": "8ceeb01fd99a6c2723d67aaa649190ba",
+    "userId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
+    "userType": "STUDENT",
+    "stallId": "CLASSROOM",
+    "classroomId": "grade1",
+    "objectId": "do_53487589875983478",
+    "edata": {
+        "progress": 100,
+        "duration": 1354
+    }
 }
 ```
 
 **ASSESS**
 ```javascript
 {
-    "objectId": String, // Content Id
     "id": String, // Assessment id
     "type": String, // assessment/quiz 
     "title": String, // Assessment title
@@ -84,23 +86,23 @@ Sample:
 Sample:
 ```javascript
 {
-  "eid": "ASSESS",
-  "ets": 1547613077259,
-  "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-  "userId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
-  "userType": "STUDENT",
-  "stallId": "CLASSROOM",
-  "classroomId": "grade1",
-  "edata": {
-    "maxscore": 10,
-    "title": "Adition of two number",
-    "score": 2,
-    "type": "assesment",
+    "eid": "ASSESS",
+    "ets": 1547613077259,
+    "did": "8ceeb01fd99a6c2723d67aaa649190ba",
+    "userId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
+    "userType": "STUDENT",
+    "stallId": "CLASSROOM",
+    "classroomId": "grade1",
     "objectId": "do_53487589875983478",
-    "id": "item_34758349759743854",
-    "pass": "no",
-    "duration": 60
-  }
+    "edata": {
+        "maxscore": 10,
+        "title": "Adition of two number",
+        "score": 2,
+        "type": "assesment",
+        "id": "item_34758349759743854",
+        "pass": "no",
+        "duration": 60
+    }
 }
 ```
 
