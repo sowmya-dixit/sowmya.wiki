@@ -1,17 +1,13 @@
-### Type of events: 
-    1. START
-    2. ASSESS
-    3. END
-
-**Event Envelope**
+## Event Envelope
 ```javascript
 
 {
     "eid": String,
     "ets": Long,
     "did": String,
-    "userId": String,
-    "userType": String, // STUDENT/TEACHER/PARENT
+    "visitorId": String, // Visitor Id
+    "profileId": String,
+    "profileType": String, // STUDENT/TEACHER/PARENT
     "stallId": String, //Stall name - CLASSROOM, STAFFROOM, HOME
     "classroomId": String, // Present only if stallId=CLASSROOM
     "objectId": String, // Content Id
@@ -19,7 +15,7 @@
 }
 ```
 
-## EDATA
+### EDATA
 
 **START** 
 ```javascript
@@ -34,8 +30,9 @@ Sample:
     "eid": "START",
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-    "userId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
-    "userType": "STUDENT",
+    "visitorId": "visitor-1",
+    "profileId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
+    "profileType": "STUDENT",
     "stallId": "CLASSROOM",
     "classroomId": "grade1",
     "objectId": "do_53487589875983478",
@@ -61,8 +58,9 @@ Sample:
     "eid": "END",
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-    "userId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
-    "userType": "STUDENT",
+    "visitorId": "visitor-1",
+    "profileId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
+    "profileType": "STUDENT",
     "stallId": "CLASSROOM",
     "classroomId": "grade1",
     "objectId": "do_53487589875983478",
@@ -93,8 +91,9 @@ Sample:
     "eid": "ASSESS",
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-    "userId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
-    "userType": "STUDENT",
+    "visitorId": "visitor-1",
+    "profileId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
+    "profileType": "STUDENT",
     "stallId": "CLASSROOM",
     "classroomId": "grade1",
     "objectId": "do_53487589875983478",
