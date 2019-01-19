@@ -50,6 +50,8 @@ Sample:
 ```javascript
 {
     "progress": Int, // progress percentage
+    "type": String, //app,portal,staffroom,classroom
+    "mode": String, //play/edit
     "duration": Int // Timespent on session
 }
 ```
@@ -66,7 +68,9 @@ Sample:
     "objectId": "do_53487589875983478",
     "edata": {
         "progress": 100,
-        "duration": 1354
+        "duration": 1354,
+        "type": "classroom",
+        "mode": "play"
     }
 }
 ```
