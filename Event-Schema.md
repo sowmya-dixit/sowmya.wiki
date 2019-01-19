@@ -72,7 +72,6 @@ Sample:
 ```javascript
 {
     "objectId": String, // Content Id
-    "subject": String, // 
     "itemId": String, // Assessment id
     "pass": String, // yes/no
     "duration": Int, // TimeSpent on item
@@ -90,7 +89,6 @@ Sample:
   "classroomId": "grade1",
   "edata": {
     "objectId": "do_53487589875983478",
-    "subject": "maths",
     "itemId": "item_34758349759743854",
     "pass": "yes",
     "duration": 60
