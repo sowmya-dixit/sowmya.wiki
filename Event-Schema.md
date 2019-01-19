@@ -6,11 +6,18 @@
     "ets": Long,
     "did": String,
     "visitorId": String, // Visitor Id
+    "visitorName": String, // Visitor Name
     "profileId": String,
     "profileType": String, // STUDENT/TEACHER/PARENT
     "stallId": String, //Stall name - CLASSROOM, STAFFROOM, HOME
     "classroomId": String, // Present only if stallId=CLASSROOM
-    "objectId": String, // Content Id
+    "content": { // Optional.
+        "id": String, // Content Id
+        "type": String, // Content Type
+        "topics": List[String], // topics covered in this content
+        "subject": String,
+        "grade": String 
+    },
     "edata": EDATA
 }
 ```
@@ -35,7 +42,13 @@ Sample:
     "profileType": "STUDENT",
     "stallId": "CLASSROOM",
     "classroomId": "grade1",
-    "objectId": "do_53487589875983478",
+    "content": {
+        "id": "do_53487589875983478",
+        "type": "Content",
+        "topics": ["T1", "T2"],
+        "subject": "Geography",
+        "grade": "4"
+    },
     "edata": {
         "type": "classroom",
         "mode": "play"
@@ -63,7 +76,13 @@ Sample:
     "profileType": "STUDENT",
     "stallId": "CLASSROOM",
     "classroomId": "grade1",
-    "objectId": "do_53487589875983478",
+    "content": {
+        "id": "do_53487589875983478",
+        "type": "Content",
+        "topics": ["T1", "T2"],
+        "subject": "Geography",
+        "grade": "4"
+    },
     "edata": {
         "progress": 100,
         "duration": 1354,
@@ -96,7 +115,13 @@ Sample:
     "profileType": "STUDENT",
     "stallId": "CLASSROOM",
     "classroomId": "grade1",
-    "objectId": "do_53487589875983478",
+    "content": {
+        "id": "do_53487589875983478",
+        "type": "Content",
+        "topics": ["T1", "T2"],
+        "subject": "Geography",
+        "grade": "4"
+    },
     "edata": {
         "maxscore": 10,
         "title": "Adition of two number",
