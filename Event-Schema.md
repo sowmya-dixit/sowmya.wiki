@@ -72,7 +72,11 @@ Sample:
 ```javascript
 {
     "objectId": String, // Content Id
-    "itemId": String, // Assessment id
+    "id": String, // Assessment id
+    "type": String, // assessment/quiz 
+    "title": String, // Assessment title
+    "score": Int, // Evaluated score
+    "maxscore": Int, // Defined score to this assessment/question
     "pass": String, // yes/no
     "duration": Int, // TimeSpent on item
 }
@@ -88,9 +92,13 @@ Sample:
   "stallId": "CLASSROOM",
   "classroomId": "grade1",
   "edata": {
+    "maxscore": 10,
+    "title": "Adition of two number",
+    "score": 2,
+    "type": "assesment",
     "objectId": "do_53487589875983478",
-    "itemId": "item_34758349759743854",
-    "pass": "yes",
+    "id": "item_34758349759743854",
+    "pass": "no",
     "duration": 60
   }
 }
