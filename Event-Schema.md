@@ -13,6 +13,7 @@
     "classroomId": String, // Present only if stallId=CLASSROOM
     "content": { // Optional.
         "id": String, // Content Id
+        "name": String, // Content Name
         "type": String, // Content Type
         "topics": List[String], // topics covered in this content
         "subject": String,
@@ -44,6 +45,7 @@ Sample:
     "classroomId": "grade1",
     "content": {
         "id": "do_53487589875983478",
+        "name": "content-1",
         "type": "Content",
         "topics": ["T1", "T2"],
         "subject": "Geography",
@@ -78,6 +80,7 @@ Sample:
     "classroomId": "grade1",
     "content": {
         "id": "do_53487589875983478",
+        "name": "content-1",
         "type": "Content",
         "topics": ["T1", "T2"],
         "subject": "Geography",
@@ -117,6 +120,7 @@ Sample:
     "classroomId": "grade1",
     "content": {
         "id": "do_53487589875983478",
+        "name": "content-1",
         "type": "Content",
         "topics": ["T1", "T2"],
         "subject": "Geography",
