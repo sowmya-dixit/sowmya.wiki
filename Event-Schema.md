@@ -98,7 +98,7 @@ Sample:
         "maxscore": 10,
         "title": "Adition of two number",
         "score": 2,
-        "type": "assesment",
+        "type": "assessment",
         "id": "item_34758349759743854",
         "pass": "no",
         "duration": 60
