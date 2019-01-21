@@ -11,6 +11,8 @@
     "profileType": String, // STUDENT/TEACHER/PARENT
     "stallId": String, //Stall name - CLASSROOM, STAFFROOM, HOME
     "classroomId": String, // Present only if stallId=CLASSROOM
+    "school": String, // School Name
+    "district": String, // District Name
     "content": { // Optional.
         "id": String, // Content Id
         "name": String, // Content Name
@@ -43,6 +45,8 @@ Sample:
     "profileType": "STUDENT",
     "stallId": "CLASSROOM",
     "classroomId": "grade1",
+    "school": "school-1",
+    "district": "Bangalore",
     "content": {
         "id": "do_53487589875983478",
         "name": "content-1",
@@ -78,6 +82,8 @@ Sample:
     "profileType": "STUDENT",
     "stallId": "CLASSROOM",
     "classroomId": "grade1",
+    "school": "school-1",
+    "district": "Bangalore",
     "content": {
         "id": "do_53487589875983478",
         "name": "content-1",
@@ -118,6 +124,8 @@ Sample:
     "profileType": "STUDENT",
     "stallId": "CLASSROOM",
     "classroomId": "grade1",
+    "school": "school-1",
+    "district": "Bangalore",
     "content": {
         "id": "do_53487589875983478",
         "name": "content-1",
