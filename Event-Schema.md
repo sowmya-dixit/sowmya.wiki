@@ -15,6 +15,9 @@
     "school": String, // School Name
     "district": String, // District Name
     "period": String,
+    "topics": List[String], // Topics covered by teacher
+    "subject": String, // Teacher specific subject
+    "grade": String, // Teacher specific grade 
     "content": { // Optional.
         "id": String, // Content Id
         "name": String, // Content Name
@@ -72,7 +75,8 @@ Sample:
     "progress": Int, // progress percentage
     "type": String, //app,portal,staffroom,classroom
     "mode": String, //play/edit
-    "duration": Int // Timespent on session
+    "duration": Int, // Timespent on session in seconds
+    "engagementDuration": Int // Engagement time in seconds
 }
 ```
 Sample:
