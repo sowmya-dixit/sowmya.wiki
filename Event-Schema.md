@@ -9,7 +9,8 @@
     "visitorName": String, // Visitor Name
     "profileId": String,
     "profileType": String, // STUDENT/TEACHER/PARENT
-    "stallId": String, //Stall name - CLASSROOM, STAFFROOM, HOME
+    "stallId": String, //Stall unique id
+    "stallName": String, //Stall Name - CLASSROOM, STAFFROOM, HOME
     "classroomId": String, // Present only if stallId=CLASSROOM
     "school": String, // School Name
     "district": String, // District Name
@@ -44,7 +45,8 @@ Sample:
     "visitorId": "visitor-1",
     "profileId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
     "profileType": "STUDENT",
-    "stallId": "CLASSROOM",
+    "stallId": "classroom-1",
+    "stallName": "CLASSROOM",
     "classroomId": "grade1",
     "school": "school-1",
     "district": "Bangalore",
@@ -82,7 +84,8 @@ Sample:
     "visitorId": "visitor-1",
     "profileId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
     "profileType": "STUDENT",
-    "stallId": "CLASSROOM",
+    "stallId": "classroom-1",
+    "stallName": "CLASSROOM",
     "classroomId": "grade1",
     "school": "school-1",
     "district": "Bangalore",
@@ -125,7 +128,8 @@ Sample:
     "visitorId": "visitor-1",
     "profileId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
     "profileType": "STUDENT",
-    "stallId": "CLASSROOM",
+    "stallId": "classroom-1",
+    "stallName": "CLASSROOM",
     "classroomId": "grade1",
     "school": "school-1",
     "district": "Bangalore",
