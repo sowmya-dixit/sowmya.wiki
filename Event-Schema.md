@@ -13,6 +13,7 @@
     "classroomId": String, // Present only if stallId=CLASSROOM
     "school": String, // School Name
     "district": String, // District Name
+    "period": String,
     "content": { // Optional.
         "id": String, // Content Id
         "name": String, // Content Name
@@ -47,6 +48,7 @@ Sample:
     "classroomId": "grade1",
     "school": "school-1",
     "district": "Bangalore",
+    "period": "P1",
     "content": {
         "id": "do_53487589875983478",
         "name": "content-1",
@@ -84,6 +86,7 @@ Sample:
     "classroomId": "grade1",
     "school": "school-1",
     "district": "Bangalore",
+    "period": "P1",
     "content": {
         "id": "do_53487589875983478",
         "name": "content-1",
@@ -126,6 +129,7 @@ Sample:
     "classroomId": "grade1",
     "school": "school-1",
     "district": "Bangalore",
+    "period": "P1",
     "content": {
         "id": "do_53487589875983478",
         "name": "content-1",
