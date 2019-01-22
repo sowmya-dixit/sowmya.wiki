@@ -1,23 +1,29 @@
-## Event Envelope
+## DevCon Event Envelope
 ```javascript
 
 {
     "eid": String,
     "ets": Long,
     "did": String,
-    "visitorId": String, // Visitor Id
-    "visitorName": String, // Visitor Name
-    "profileId": String,
-    "profileType": String, // STUDENT/TEACHER/PARENT
-    "stallId": String, //Stall unique id
-    "stallName": String, //Stall Name - CLASSROOM, STAFFROOM, HOME
-    "classroomId": String, // Present only if stallId=CLASSROOM
-    "school": String, // School Name
-    "district": String, // District Name
-    "period": String,
-    "topics": List[String], // Topics covered by teacher
-    "subject": String, // Teacher specific subject
-    "grade": String, // Teacher specific grade 
+    "dimensions": {
+        "visitorId": String, // Visitor Id
+        "visitorName": String, // Visitor Name
+        "studentId": String,
+        "studentName": String,
+        "teacherId": String,
+        "teacherName": String,
+        "parentId": String,
+        "parentName": String,
+        "stallId": String, //Stall unique id
+        "ideaId": String, //Idea unique id
+        "classroomId": String, // Present only if stallId=CLASSROOM
+        "school": String, // School Name
+        "district": String, // District Name
+        "period": String,
+        "topics": List[String], // Topics covered by teacher
+        "subject": String, // Teacher specific subject
+        "grade": String // Teacher specific grade 
+    },
     "content": { // Optional.
         "id": String, // Content Id
         "name": String, // Content Name
@@ -32,28 +38,97 @@
 
 ### EDATA
 
-**START** 
+**DC_START** 
+```javascript
+{}
+```
+Sample:
 ```javascript
 {
-    "type": String, //app,portal,staffroom,classroom
-    "mode": String //play/edit
+    "eid": "DC_START",
+    "ets": 1547613077259,
+    "did": "8ceeb01fd99a6c2723d67aaa649190ba",
+    "dimensions": {
+        "visitorId": "visitor-1",
+        "visitorName": "visitor-1"
+        "studentId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
+        "studentName": "STU1",
+        "stallId": "classroom",
+        "ideaId": "classroom",
+        "classroomId": "grade1",
+        "school": "school-1",
+        "district": "Bangalore",
+        "period": "P1"
+        "topics": ["T1", "T2"],
+        "subject": "Geography",
+        "grade": "4"
+    },
+    "edata": {
+    }
+}
+```
+
+**DC_ATTENDANCE**
+```javascript
+{
+    "value": Int // % of attendance 0 or 100
 }
 ```
 Sample:
 ```javascript
 {
-    "eid": "START",
+    "eid": "DC_ATTENDANCE",
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-    "visitorId": "visitor-1",
-    "profileId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
-    "profileType": "STUDENT",
-    "stallId": "classroom-1",
-    "stallName": "CLASSROOM",
-    "classroomId": "grade1",
-    "school": "school-1",
-    "district": "Bangalore",
-    "period": "P1",
+    "dimensions": {
+        "visitorId": "visitor-1",
+        "visitorName": "visitor-1"
+        "studentId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
+        "studentName": "STU1",
+        "stallId": "classroom",
+        "ideaId": "classroom",
+        "classroomId": "grade1",
+        "school": "school-1",
+        "district": "Bangalore",
+        "period": "P1"
+        "topics": ["T1", "T2"],
+        "subject": "Geography",
+        "grade": "4"
+    },
+    "edata": {
+        "value": 100
+    }
+}
+```
+
+**DC_ENGAGEMENT**
+```javascript
+{
+    "value": Int,  // % of engagement
+    "duration": Int // TimeSpent on content in seconds
+}
+```
+Sample:
+```javascript
+{
+    "eid": "DC_ENGAGEMENT",
+    "ets": 1547613077259,
+    "did": "8ceeb01fd99a6c2723d67aaa649190ba",
+    "dimensions": {
+        "visitorId": "visitor-1",
+        "visitorName": "visitor-1"
+        "studentId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
+        "studentName": "STU1",
+        "stallId": "classroom",
+        "ideaId": "classroom",
+        "classroomId": "grade1",
+        "school": "school-1",
+        "district": "Bangalore",
+        "period": "P1"
+        "topics": ["T1", "T2"],
+        "subject": "Geography",
+        "grade": "4"
+    },
     "content": {
         "id": "do_53487589875983478",
         "name": "content-1",
@@ -63,37 +138,40 @@ Sample:
         "grade": "4"
     },
     "edata": {
-        "type": "classroom",
-        "mode": "play"
+        "value": 80,
+        "duration": 110
     }
 }
 ```
 
-**END**
+**DC_PERFORMANCE**
 ```javascript
 {
-    "progress": Int, // progress percentage
-    "type": String, //app,portal,staffroom,classroom
-    "mode": String, //play/edit
-    "duration": Int, // Timespent on session in seconds
-    "engagementDuration": Int // Engagement time in seconds
+    "value": Int,  // % of performance
+    "duration": Int // TimeSpent on item in seconds
 }
 ```
 Sample:
 ```javascript
 {
-    "eid": "END",
+    "eid": "DC_PERFORMANCE",
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-    "visitorId": "visitor-1",
-    "profileId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
-    "profileType": "STUDENT",
-    "stallId": "classroom-1",
-    "stallName": "CLASSROOM",
-    "classroomId": "grade1",
-    "school": "school-1",
-    "district": "Bangalore",
-    "period": "P1",
+    "dimensions": {
+        "visitorId": "visitor-1",
+        "visitorName": "visitor-1"
+        "studentId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
+        "studentName": "STU1",
+        "stallId": "classroom",
+        "ideaId": "classroom",
+        "classroomId": "grade1",
+        "school": "school-1",
+        "district": "Bangalore",
+        "period": "P1"
+        "topics": ["T1", "T2"],
+        "subject": "Geography",
+        "grade": "4"
+    },
     "content": {
         "id": "do_53487589875983478",
         "name": "content-1",
@@ -103,87 +181,20 @@ Sample:
         "grade": "4"
     },
     "edata": {
-        "progress": 100,
-        "duration": 1354,
-        "type": "classroom",
-        "mode": "play"
+        "value": 80,
+        "duration": 110
     }
 }
-```
-
-**ASSESS**
-```javascript
-{
-    "id": String, // Assessment id
-    "type": String, // assessment/quiz 
-    "title": String, // Assessment title
-    "score": Int, // Evaluated score
-    "maxscore": Int, // Defined score to this assessment/question
-    "pass": String, // yes/no
-    "duration": Int, // TimeSpent on item
-}
-```
-Sample:
-```javascript
-{
-    "eid": "ASSESS",
-    "ets": 1547613077259,
-    "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-    "visitorId": "visitor-1",
-    "profileId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
-    "profileType": "STUDENT",
-    "stallId": "classroom-1",
-    "stallName": "CLASSROOM",
-    "classroomId": "grade1",
-    "school": "school-1",
-    "district": "Bangalore",
-    "period": "P1",
-    "content": {
-        "id": "do_53487589875983478",
-        "name": "content-1",
-        "type": "Content",
-        "topics": ["T1", "T2"],
-        "subject": "Geography",
-        "grade": "4"
-    },
-    "edata": {
-        "maxscore": 10,
-        "title": "Adition of two number",
-        "score": 2,
-        "type": "assessment",
-        "id": "item_34758349759743854",
-        "pass": "no",
-        "duration": 60
-    }
-}
-```
-
-**STAFFROOM WORKFLOW**
-```javascript
-	START - type = app/portal
-		-
-		-
-		START - type = staffroom
-		-
-		-
-		END - type = staffroom
-	-
-	-
-	END - type = app/portal
 ```
 
 **CLASSROOM WORKFLOW**
 ```javascript
-	START - type = app/portal
-		-
-		-
-		START - type = classroom
-		-
-		ASSESS
-		ASSESS
-		-
-		END - type = classroom
-	-
-	-
-	END - type = app/portal
+    DC_START 
+    -
+    -
+    DC_ATTENDANCE 
+    -
+    DC_ENGAGEMENT 
+    -
+    DC_PERFORMANCE
 ```
