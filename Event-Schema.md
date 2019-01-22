@@ -15,7 +15,9 @@
         "parentId": String,
         "parentName": String,
         "stallId": String, //Stall unique id
+        "stallName": String, //Stall name
         "ideaId": String, //Idea unique id
+        "ideaName": String, //Idea name
         "classroomId": String, // Present only if stallId=CLASSROOM
         "school": String, // School Name
         "district": String, // District Name
@@ -53,8 +55,10 @@ Sample:
         "visitorName": "visitor-1"
         "studentId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
         "studentName": "STU1",
-        "stallId": "classroom",
-        "ideaId": "classroom",
+        "stallId": "STA2",
+        "stallName": "Classroom",
+        "ideaId": "IDE1",
+        "ideaName": "APPU Classroom",
         "classroomId": "grade1",
         "school": "school-1",
         "district": "Bangalore",
@@ -85,8 +89,10 @@ Sample:
         "visitorName": "visitor-1"
         "studentId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
         "studentName": "STU1",
-        "stallId": "classroom",
-        "ideaId": "classroom",
+        "stallId": "STA2",
+        "stallName": "Classroom",
+        "ideaId": "IDE1",
+        "ideaName": "APPU Classroom",
         "classroomId": "grade1",
         "school": "school-1",
         "district": "Bangalore",
@@ -119,8 +125,10 @@ Sample:
         "visitorName": "visitor-1"
         "studentId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
         "studentName": "STU1",
-        "stallId": "classroom",
-        "ideaId": "classroom",
+        "stallId": "STA2",
+        "stallName": "Classroom",
+        "ideaId": "IDE1",
+        "ideaName": "APPU Classroom",
         "classroomId": "grade1",
         "school": "school-1",
         "district": "Bangalore",
@@ -162,8 +170,10 @@ Sample:
         "visitorName": "visitor-1"
         "studentId": "ee6bf8fa-48ce-4c58-9d51-6187f0c98813",
         "studentName": "STU1",
-        "stallId": "classroom",
-        "ideaId": "classroom",
+        "stallId": "STA2",
+        "stallName": "Classroom",
+        "ideaId": "IDE1",
+        "ideaName": "APPU Classroom",
         "classroomId": "grade1",
         "school": "school-1",
         "district": "Bangalore",
