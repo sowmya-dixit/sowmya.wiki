@@ -38,6 +38,15 @@
 }
 ```
 
+### Types of events:
+- **DC_REGISTER**
+- **DC_START**
+- **DC_ATTENDANCE**
+- **DC_ENGAGEMENT**
+- **DC_PERFORMANCE**
+- **DC_BUY**
+- **DC_FEEDBACK**
+
 ### EDATA
 
 **DC_START** 
