@@ -13,15 +13,11 @@
         "stallName": String, //Stall name
         "ideaId": String, //Idea unique id
         "ideaName": String, //Idea name
-        "gameSession": String // Unique id for each game session (Present only for quiz)
+        "sid": String // Unique id for each game session (Present only for quiz)
     },
-    "object": { // Optional.
-        "id": String, // Content Id
-        "name": String, // Content Name
-        "type": String, // Content Type
-        "subject": String,
-        "grade": String 
-    },
+    "contentId": String,
+    "contentType": String,
+    "contentName": String,
     "edata": EDATA
 }
 ```
@@ -101,13 +97,11 @@ Sample:
         "ideaId": "IDE1",
         "ideaName": "Classroom"
     },
-    "object": {
-        "id": "do_53487589875983478",
-        "name": "content-1",
-        "type": "Content",
-        "subject": "Science",
-        "grade": "Class-6"
-    },
+    "contentId": "do_53487589875983478",
+    "contentType": "Content",
+    "contentName": "content-1",
+    "subject": "Science",
+    "grade": "Class-6"
     "edata": {
         "duration": 110
     }
@@ -135,17 +129,16 @@ Sample:
         "stallName": "GAMES",
         "ideaId": "IDE1",
         "ideaName": "MULTIPLAYER QUIZ",
-        "gameSession": "Session20"
+        "sid": "Session20"
     },
-    "object": {
-        "id": "do_53487589875983478",
-        "name": "Assessment1",
-        "type": "AssessmentItem",
-        "subject": "Science",
-        "grade": "Class-6"
-    },
+    "contentId": "do_53487589875983478",
+    "contentType": "AssessmentItem",
+    "contentName": "Assessment1",
+    "subject": "Science",
+    "grade": "Class-6"
     "edata": {
-        "duration": 110
+        "duration": 110,
+        "score": 5
     }
 }
 ```
