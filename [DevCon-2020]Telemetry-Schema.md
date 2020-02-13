@@ -6,15 +6,10 @@
     "mid": String,
     "ets": Long,
     "did": String,
-    "dimensions": {
-        "profileId": String, // Visitor Id
-        "profileName": String, // Visitor Name
-        "stallId": String, //Stall unique id
-        "stallName": String, //Stall name
-        "ideaId": String, //Idea unique id
-        "ideaName": String, //Idea name
-        "sid": String // Unique id for each game session (Present only for quiz)
-    },
+    "profileId": String, // Visitor Id
+    "stallId": String, //Stall unique id
+    "ideaId": String, //Idea unique id
+    "sid": String, // Unique id for each game session (Present only for quiz)
     "contentId": String,
     "contentType": String,
     "contentName": String,
@@ -43,10 +38,7 @@ Sample:
     "mid": "gsyhbvtfd99a6c2723d67aaa649190ba",
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-    "dimensions": {
-        "profileId": "visitor-1",
-        "profileName": "Visitor-1"
-    },
+    "profileId": "visitor-1",
     "edata": {
     }
 }
@@ -63,14 +55,9 @@ Sample:
     "mid": "gsyhbvtfd99a6c2723d67aaa649190ba",
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-    "dimensions": {
-        "profileId": "visitor-1",
-        "profileName": "Visitor-1"
-        "stallId": "STA2",
-        "stallName": "SCHOOL",
-        "ideaId": "IDE1",
-        "ideaName": "Classroom"
-    },
+    "profileId": "visitor-1",
+    "stallId": "STA2",
+    "ideaId": "IDE1",
     "edata": {
     }
 }
@@ -89,19 +76,14 @@ Sample:
     "mid": "gsyhbvtfd99a6c2723d67aaa649190ba",
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-    "dimensions": {
-        "profileId": "visitor-1",
-        "profileName": "Visitor-1"
-        "stallId": "STA2",
-        "stallName": "SCHOOL",
-        "ideaId": "IDE1",
-        "ideaName": "Classroom"
-    },
+    "profileId": "visitor-1",
+    "stallId": "STA2",
+    "ideaId": "IDE1",
     "contentId": "do_53487589875983478",
     "contentType": "Content",
     "contentName": "content-1",
     "subject": "Science",
-    "grade": "Class-6"
+    "grade": "Class-6",
     "edata": {
         "duration": 110
     }
@@ -122,20 +104,13 @@ Sample:
     "mid": "gsyhbvtfd99a6c2723d67aaa649190ba",
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-    "dimensions": {
-        "profileId": "visitor-1",
-        "profileName": "Visitor-1"
-        "stallId": "STA3",
-        "stallName": "GAMES",
-        "ideaId": "IDE1",
-        "ideaName": "MULTIPLAYER QUIZ",
-        "sid": "Session20"
-    },
+    "profileId": "visitor-1",
+    "stallId": "STA3",
+    "ideaId": "IDE1",
+    "sid": "Session20",
     "contentId": "do_53487589875983478",
     "contentType": "AssessmentItem",
     "contentName": "Assessment1",
-    "subject": "Science",
-    "grade": "Class-6"
     "edata": {
         "duration": 110,
         "score": 5
@@ -154,10 +129,7 @@ Sample:
     "mid": "gsyhbvtfd99a6c2723d67aaa649190ba",
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-    "dimensions": {
-        "profileId": "visitor-1",
-        "profileName": "Visitor-1"
-    },
+    "profileId": "visitor-1",
     "edata": {
     }
 }
@@ -176,14 +148,9 @@ Sample:
     "mid": "gsyhbvtfd99a6c2723d67aaa649190ba",
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
-    "dimensions": {
-        "profileId": "visitor-1",
-        "profileName": "Visitor-1"
-        "stallId": "STA3",
-        "stallName": "GAMES",
-        "ideaId": "IDE1",
-        "ideaName": "MULTIPLAYER QUIZ"
-    },
+    "profileId": "visitor-1",
+    "stallId": "STA3",
+    "ideaId": "IDE1",
     "edata": {
         "points": "5"
     }
